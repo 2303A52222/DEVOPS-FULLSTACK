@@ -1,0 +1,28 @@
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px  4%;
+}
+.navbar .brand {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.navbar .brand-name {
+    font-size: 28px;
+    font-weight: 800;
+    line-height: 1;
+    color: #d35400;
+    letter-spacing: -0.04em;
+}
+
+.navbar .brand-tagline {
+    font-size: 13px;
+    color: #666;
+    font-weight: 500;
+}
+.navbar .profile {
+    width: 40px;
+}

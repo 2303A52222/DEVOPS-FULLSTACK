@@ -1,0 +1,134 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+:root {
+  --landing-ink: #0f172a;
+  --landing-muted: #4b5563;
+  --landing-surface: #f8fafc;
+  --landing-accent: #0f766e;
+  --landing-accent-2: #f59e0b;
+  --landing-card: #ffffff;
+}
+
+.landing {
+  min-height: 100vh;
+  padding: 56px 28px 72px;
+  background:
+    radial-gradient(circle at 10% 0%, rgba(15, 118, 110, 0.18), transparent 40%),
+    radial-gradient(circle at 90% 10%, rgba(245, 158, 11, 0.18), transparent 34%),
+    linear-gradient(180deg, #eef8f7 0%, var(--landing-surface) 40%, #fff 100%);
+  color: var(--landing-ink);
+  font-family: 'Space Grotesk', Outfit, sans-serif;
+}
+
+.landing-hero {
+  max-width: 920px;
+  margin: 0 auto;
+  text-align: center;
+  animation: rise 480ms ease-out both;
+}
+
+.landing-kicker {
+  display: inline-block;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--landing-accent);
+  margin-bottom: 12px;
+}
+
+.landing-hero h1 {
+  font-size: clamp(2rem, 5.2vw, 3.8rem);
+  line-height: 1.1;
+  margin-bottom: 16px;
+}
+
+.landing-subtitle {
+  margin: 0 auto;
+  max-width: 760px;
+  color: var(--landing-muted);
+  font-size: clamp(1rem, 2vw, 1.2rem);
+  line-height: 1.65;
+}
+
+.landing-grid {
+  width: min(1120px, 100%);
+  margin: 44px auto 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.portal-card {
+  position: relative;
+  border-radius: 18px;
+  padding: 24px;
+  background: var(--landing-card);
+  border: 1px solid rgba(15, 23, 42, 0.08);
+  box-shadow: 0 14px 34px rgba(2, 8, 23, 0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  animation: rise 560ms ease-out both;
+}
+
+.portal-card h2 {
+  font-size: 1.38rem;
+  line-height: 1.3;
+}
+
+.portal-card p {
+  color: var(--landing-muted);
+  line-height: 1.6;
+  min-height: 100px;
+}
+
+.portal-chip {
+  width: fit-content;
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #fff;
+  background: linear-gradient(135deg, var(--landing-accent), var(--landing-accent-2));
+}
+
+.portal-action {
+  width: fit-content;
+  margin-top: auto;
+  padding: 10px 14px;
+  border-radius: 12px;
+  text-decoration: none;
+  color: #fff;
+  background: linear-gradient(135deg, #0f766e, #0f766e 45%, #0891b2);
+  font-weight: 600;
+  transition: transform 160ms ease, box-shadow 160ms ease;
+}
+
+.portal-action:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 16px rgba(15, 118, 110, 0.22);
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 980px) {
+  .landing-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .portal-card p {
+    min-height: 0;
+  }
+}

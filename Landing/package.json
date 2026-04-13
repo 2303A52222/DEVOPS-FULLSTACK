@@ -1,0 +1,9 @@
+{
+  "name": "hungrybites-landing",
+  "version": "1.0.0",
+  "description": "HungryBites - All in one landing page",
+  "scripts": {
+    "dev": "npx http-server",
+    "build": "echo 'Landing page is static HTML'"
+  }
+}

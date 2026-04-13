@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: food-del-backend
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: MONGODB_URI
+        prompt: false
+      - key: JWT_SECRET
+        prompt: false
+      - key: STRIPE_SECRET_KEY
+        prompt: false
+      - key: STRIPE_PUBLISH_KEY
+        prompt: false
+      - key: PORT
+        value: 4000

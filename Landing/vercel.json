@@ -1,0 +1,6 @@
+{
+  "name": "hungrybites-landing-page",
+  "buildCommand": "echo 'Building static page'",
+  "outputDirectory": ".",
+  "env": {}
+}
